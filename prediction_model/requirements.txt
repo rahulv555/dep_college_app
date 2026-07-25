@@ -46,7 +46,7 @@ pandas-profiling==3.2.0
 parso==0.8.6
 patsy==1.0.2
 phik==0.12.5
-pillow==12.1.1
+pillow>=12.3.0
 platformdirs==4.9.2
 plotly==6.5.2
 prompt_toolkit==3.0.52
